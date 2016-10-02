@@ -1,19 +1,20 @@
 ### Tetris
-* Playable
+* Status: playable
+* Issues: score in game is broken 
 * Requirements: sprites, divider, DAA
 
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_44_42-gb-ES6.png)
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2020_25_16-gb-ES6.png)
 
 ### Dr. Mario
-* Playable
+* Status: playable
 * Requirements: sprites, OBJ horizontal flipping, HALT
 
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_53_16-gb-ES6.png)
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_53_32-gb-ES6.png)
 
 ### Asteroids
-* Playable
+* Status: playable
 * Issues: speed, spaceship sprite when rotating
 * Requirements: support of OBJ vertical flipping
 
@@ -21,5 +22,5 @@
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_54_32-gb-ES6.png)
 
 ### Motocross Maniacs
-* Not playable
+* Status: not playable
 * Requirements: window
