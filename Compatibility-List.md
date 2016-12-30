@@ -14,8 +14,8 @@
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_53_32-gb-ES6.png)
 
 ### Asteroids
-* Status: playable
-* Issues: speed, spaceship sprite when rotating
+* Status: playable 
+* Issues: speed lower than 100%, asteroids sprites are not fully rendered on borders.
 * Requirements: support of OBJ vertical flipping
 
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_54_08-gb-ES6.png)
