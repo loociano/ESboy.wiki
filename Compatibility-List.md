@@ -15,7 +15,10 @@
 
 ### Asteroids
 * Status: playable 
-* Issues: speed lower than 100%, asteroids sprites are not fully rendered on borders.
+* Issues: 
+  1. Title screens are broken (windowing?)
+  2. speed is slightly lower than 100%
+  3. asteroids sprites are not fully rendered on screen borders 
 * Requirements: support of OBJ vertical flipping
 
 ![](https://raw.githubusercontent.com/loociano/gb-ES6/master/screenshots/2016-10-02%2019_54_08-gb-ES6.png)
