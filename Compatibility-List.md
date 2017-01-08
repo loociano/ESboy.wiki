@@ -26,5 +26,5 @@
 * Requirements: window
 
 ### Super Mario Land
-* Status: not playable
-* Requirements: MBC1
+* Status: playable since 0.0.3
+* Requirements: MBC1, horizontal scrolling (SCX), Windowing (only for pausing)
